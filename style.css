@@ -1,0 +1,172 @@
+
+
+body {
+  margin: 0;
+  font-family: Arial;
+}
+
+.header {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  padding: 15px;
+}
+
+h1{
+  margin: 0;
+}
+
+.categories {
+  display: flex;
+  gap: 15px;
+  padding: 15px;
+}
+
+.banner {
+  background: purple;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+.courses {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 15px;
+  padding: 15px;
+}
+
+.card {
+  flex: 0 1 500px;
+  border: 1px solid gray;
+  padding: 20px;
+  min-width: 0;
+}
+
+.join-btn, .box-a, .box-b {
+  display: none;
+}
+
+.courses {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+.page {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  grid-template-areas: "side main";
+  
+}
+
+.categories {
+  grid-area: side;
+  flex-direction: column;
+}
+
+.main {
+  grid-area: main;
+}
+
+
+
+.card {
+ position: static; 
+   position: relative;
+  top: 20px;
+  left: 80px; 
+}
+
+
+.badge {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  background: red;
+  color: white;
+  padding: 5px;
+}
+
+
+
+
+.join-btn {
+  display: block;
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: purple;
+  color: white;
+  padding: 10px;
+}
+
+.header {
+  position: sticky;
+  top: 0;
+  background: white;
+  z-index: 10;
+}
+
+.banner {
+  width: 100%;
+  box-sizing: border-box;
+}
+.courses {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+@media (min-width: 601px) {
+  .courses {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (min-width: 1025px) {
+  .courses {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+.card img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+@media (max-width: 600px) {
+  .header {
+    flex-wrap: wrap;
+    padding: 12px;
+  }
+
+  .header input {
+    order: 3;
+    flex-basis: 100%;
+  }
+
+  .page {
+    grid-template-columns: 1fr;
+    grid-template-areas: "side" "main";
+  }
+
+  .categories {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+}
+
+html {
+  font-size: 16px;
+}
+
+.banner h2 {
+  font-size: 2rem;
+}
+
+.card {
+  padding: 1rem;
+}
+
+.banner {
+  width: 100%;
+  min-height: 30vh;
+}
