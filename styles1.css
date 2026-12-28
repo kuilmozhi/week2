@@ -1,4 +1,4 @@
-/* SESSION 5 - COMPLETED */
+
 
 body {
   margin: 0;
@@ -9,7 +9,6 @@ body {
   display: flex;
   justify-content: space-around;
   align-items: flex-start;
-  /* height: 250px; */
   padding: 15px;
 }
 
@@ -49,10 +48,6 @@ h1{
 }
 
 
-/* SESSION 6 - LIVE CODING */
-
-
-/* STEP 1 - Grid */
 
 .courses {
   display: grid;
@@ -61,13 +56,11 @@ h1{
 }
 
 
-/* STEP 2 - Grid Template Areas */
 
 .page {
   display: grid;
   grid-template-columns: 200px 1fr;
   grid-template-areas: "side main";
-  /* min-height: 150vh; */
 }
 
 .categories {
@@ -80,19 +73,12 @@ h1{
 }
 
 
-/* STEP 3 - Relative */
 
-/* .card {
-      display: flex;
-} */
 .card {
-  /* position: static; */
    position: relative;
-  /* top: 20px;
-  left: 80px; */
+
 }
 
-/* STEP 4 - Absolute */
 .badge {
   position: absolute;
   top: 5px;
@@ -103,7 +89,6 @@ h1{
 }
 
 
-/* STEP 5 - Fixed */
 
 .join-btn {
   display: block;
@@ -116,7 +101,6 @@ h1{
 }
 
 
-/* STEP 6 - Sticky */
 
 .header {
   position: sticky;
@@ -126,7 +110,6 @@ h1{
 }
 
 
-/* STEP 7 - Z-index */
 
 .box-a {
   display: block;
@@ -146,10 +129,7 @@ h1{
   z-index: 2;
 }
 
-/* SESSION 7 - LIVE CODING */
 
-
-/* STEP 1 - Fluid width: px vs % (10-15 min) */
 
 .banner {
   width: 100%;
@@ -157,7 +137,6 @@ h1{
 }
 
 
-/* STEP 2 - width vs max-width (15-20 min) */
 
 .courses {
   width: 100%;
@@ -167,10 +146,7 @@ h1{
 }
 
 
-/* STEP 5 - Mobile-first course grid (30-35 min)
-   It replaced the Step 3 and Step 4 desktop-first (max-width) queries. */
 
-/* Mobile - default */
 .courses {
   grid-template-columns: 1fr;
 }
@@ -182,7 +158,7 @@ h1{
   }
 }
 
-/* Desktop */
+
 @media (min-width: 1025px) {
   .courses {
     grid-template-columns: repeat(3, 1fr);
@@ -190,7 +166,7 @@ h1{
 }
 
 
-/* STEP 6 - Responsive images (35-40 min) */
+
 
 .card img {
   max-width: 100%;
@@ -199,7 +175,7 @@ h1{
 }
 
 
-/* STEP 7 - Responsive header and navigation (40-45 min) */
+
 
 @media (max-width: 600px) {
   .header {
@@ -224,7 +200,6 @@ h1{
 }
 
 
-/* STEP 8 - Responsive units: rem, vw, vh (45-50 min) */
 
 html {
   font-size: 16px;
